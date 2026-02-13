@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع أعمال دهانات وديكورات</title>
+    <meta name="description" content="موقع متخصص في أعمال الدهانات والديكورات الداخلية والخارجية. نقدم خدمات عالية الجودة بأسعار تنافسية.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#4F46E5",
+                        secondary: "#6B7280",
+                        accent: "#FCD34D",
+                        light: "#F9FAFB"
+                    },
+                    fontFamily: {
+                        'cairo': ['Cairo', 'sans-serif']
+                    },
+                    spacing: {
+                        '128': '32rem',
+                        '144': '36rem',
+                    },
+                    container: {
+                        center: true,
+                        padding: {
+                            DEFAULT: '1rem',
+                            sm: '2rem',
+                            lg: '4rem',
+                            xl: '5rem',
+                            '2xl': '6rem',
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-light text-gray-800">
+    <header class="bg-white shadow-md">
+        <div class="container">
+            <nav class="flex items-center justify-between py-6">
+                <a href="#" class="text-2xl font-bold text-primary">
+                    <i class="fas fa-paint-roller mr-2"></i>
+                    دهانات وديكورات
+                </a>
+                <ul class="hidden md:flex items-center space-x-8">
+                    <li><a href="#" class="hover:text-primary transition-colors duration-300" onclick="handleNavigation(event, '#')">الرئيسية</a></li>
+                    <li><a href="#services" class="hover:text-primary transition-colors duration-300" onclick="handleNavigation(event, '#services')">خدماتنا</a></li>
+                    <li><a href="#projects" class="hover:text-primary transition-colors duration-300" onclick="handleNavigation(event, '#projects')">��شاريعنا</a></li>
+                    <li><a href="#contact" class="hover:text-primary transition-colors duration-300" onclick="handleNavigation(event, '#contact')">اتصل بنا</a></li>
+                </ul>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-600 hover:text-primary focus:outline-none focus:text-primary">
+                        <i class="fas fa-bars fa-2x"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+        <div class="hidden" id="mobile-menu">
+            <ul class="bg-gray-100 py-4 px-6">
+                <li><a href="#" class="block py-2 hover:text-primary transition-colors duration-300" onclick="handleNavigation(event, '#')">الرئيسية</a></li>
+                <li><a href="#services" class="block py-2 hover:text-primary transition-colors duration-300" onclick="handleNavigation(event, '#services')">خدماتنا</a></li>
+                <li><a href="#projects" class="block py-2 hover:text-primary transition-colors duration-300" onclick="handleNavigation(event, '#projects')">مشاريعنا</a></li>
+                <li><a href="#contact" class="block py-2 hover:text-primary transition-colors duration-300" onclick="handleNavigation(event, '#contact')">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="py-20 bg-gray-50">
+            <div class="container">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h1 class="text-4xl font-bold text-gray-900 mb-6">
+                            نحن متخصصون في عالم الدهانات والديكورات
+                        </h1>
+                        <p class="text-lg text-gray-700 mb-8">
+                            نقدم لكم أحدث التصميمات وأجود الخامات لتحويل منازلكم ومكاتبكم إلى مساحات إبداعية تعكس ذوقكم الرفيع.
+                        </p>
+                        <a href="#contact" class="bg-primary text-white py-3 px-8 rounded-md hover:bg-primary-dark transition-colors duration-300 inline-block" onclick="handleNavigation(event, '#contact')">
+                            اطلب عرض سعر
+                        </a>
+                    </div>
+                    <div>
+                        <img src="https://picsum.photos/800/600?random=1" alt="Interior Design" class="rounded-lg shadow-lg" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="py-16">
+            <div class="container">
+                <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">خدماتنا</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition-shadow duration-300">
+                        <i class="fas fa-paint-brush text-4xl text-primary mb-4"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">دهانات داخلية</h3>
+                        <p class="text-gray-600">نقدم خدمات دهان احترافية للمنازل والمكاتب باستخدام أجود أنواع الدهانات.</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition-shadow duration-300">
+                        <i class="fas fa-building text-4xl text-primary mb-4"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">دهانات خارجية</h3>
+                        <p class="text-gray-600">حماية وتجميل واجهات المباني بأحدث تقنيات الدهان المقاوم للعوامل الجوية.</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition-shadow duration-300">
+                        <i class="fas fa-ruler-combined text-4xl text-primary mb-4"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">تصميم وتنفيذ الديكور</h3>
+                        <p class="text-gray-600">تصميم وتنفيذ ديكورات داخلية عصرية وكلاسيكية تناسب جميع الأذواق.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-16 bg-gray-50">
+            <div class="container">
+                <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">مشاريعنا</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <img src="https://picsum.photos/600/400?random=2" alt="Project 1" class="w-full h-64 object-cover" loading="lazy">
+                        <div class="p-4">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">مشروع سكني فاخر</h3>
+                            <p class="text-gray-600">دهانات داخلية وخارجية وتصميم ديكور متكامل.</p>
+                        </div>
+                    </div>
+                    <div class="rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <img src="https://picsum.photos/600/400?random=3" alt="Project 2" class="w-full h-64 object-cover" loading="lazy">
+                        <div class="p-4">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">تجديد مكتب تجاري</h3>
+                            <p class="text-gray-600">تجديد كامل للمكتب وتصميم عصري وجذاب.</p>
+                        </div>
+                    </div>
+                    <div class="rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <img src="https://picsum.photos/600/400?random=4" alt="Project 3" class="w-full h-64 object-cover" loading="lazy">
+                        <div class="p-4">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">فيلا خاصة</h3>
+                            <p class="text-gray-600">تصميم وتنفيذ ديكورات فاخرة وتشطيبات عالية الجودة.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-16">
+            <div class="container">
+                <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">اتصل بنا</h2>
+                <div class="max-w-2xl mx-auto">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-gray-700 text-sm font-bold mb-2">الاسم:</label>
+                            <input type="text" id="name" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="أدخل اسمك">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-700 text-sm font-bold mb-2">البريد الإلكتروني:</label>
+                            <input type="email" id="email" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="أدخل بريدك الإلكتروني">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-700 text-sm font-bold mb-2">الرسالة:</label>
+                            <textarea id="message" rows="5" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="أدخل رسالتك"></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="bg-primary text-white py-3 px-8 rounded-md hover:bg-primary-dark transition-colors duration-300 w-full">
+                                إرسال الرسالة
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-sm">
+                    &copy; 2024 جميع الحقوق محفوظة لـ دهانات وديكورات
+                </p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-accent transition-colors duration-300">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="hover:text-accent transition-colors duration-300">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="hover:text-accent transition-colors duration-300">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        function handleNavigation(event, target) {
+            event.preventDefault();
+            window.location.href = target;
+        }
+    </script>
+</body>
+</html>
